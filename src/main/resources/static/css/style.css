@@ -1,0 +1,19 @@
+body {
+    background: #222;
+    color: white;
+    font-family: monospace;
+    padding: 20px;
+}
+
+canvas, video {
+    width: 480px;
+    max-width: 100%;
+    border: 2px solid #555;
+    display: block;
+    margin: 10px 0;
+}
+
+button {
+    padding: 8px 16px;
+    cursor: pointer;
+}

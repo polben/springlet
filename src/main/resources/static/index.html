@@ -1,14 +1,24 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WebRTC Server</title>
+    <title>Springlet Displayer</title>
+    <link rel="stylesheet" href="/css/style.css">
 </head>
+
 <body>
 
-    <h1>WebRTC Server</h1>
-    <p>Welcome to your streaming application.</p>
+    <h2>WebRTC Synthetic Video Output</h2>
+
+    <h3>Received Java Video</h3>
+
+    <video id="receiver" autoplay playsinline muted></video>
+
+    <p id="status">Waiting for connection...</p>
+
+    <button id="start">Connect</button>
+    <button id="stop">Disconnect</button>
+
+    <script src="/js/webrtc-client.js"></script>
 
 </body>
 </html>
